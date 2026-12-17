@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0.0",
+  "catalogueVersion": 2,
+  "generatedAt": "2026-12-17T01:08:10Z",
+  "institution": {
+    "nameAr": "جامعة القدس المفتوحة",
+    "nameEn": "Al-Quds Open University",
+    "appStoreUrl": "https://apps.apple.com/app/id0000000000",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=edu.qou.books",
+    "supportUrl": "https://www.qou.edu"
+  },
+  "books": [
+    {
+      "id": "ai-ml-unit2",
+      "courseCode": "CS432",
+      "titleAr": "الذكاء الاصطناعي وتطبيقاته — الوحدة الثانية",
+      "titleEn": "AI and its Applications — Unit 2",
+      "facultyAr": "كلية التكنولوجيا والعلوم التطبيقية",
+      "facultyEn": "Faculty of Technology and Applied Sciences",
+      "language": "ar",
+      "direction": "rtl",
+      "coverPath": "assets/covers/ai-ml-unit2.svg",
+      "htmlPath": "books/ai-ml-unit2/1/book.html",
+      "revision": 1,
+      "editionDisplay": "الطبعة الأولى 2026",
+      "publishedAt": "2026-10-15",
+      "sizeBytes": 12270937,
+      "sha256": "fd8fd444c5d59cc1326172b48ab1f28b384eb48aac57aa55da00d91387166b61",
+      "access": "public"
+    },
+    {
+      "id": "mlearning-6683",
+      "courseCode": "6683",
+      "titleAr": "مختبر التعلّم النقّال · أنشطة تطبيقية",
+      "titleEn": "Mobile Learning Lab · Applied Activities",
+      "facultyAr": "كلية العلوم التربوية",
+      "facultyEn": "Faculty of Educational Sciences",
+      "language": "ar",
+      "direction": "rtl",
+      "coverPath": "assets/covers/mlearning-6683.svg",
+      "htmlPath": "books/mlearning-6683/1/book.html",
+      "revision": 1,
+      "editionDisplay": "الطبعة التجريبية الأولى 2026",
+      "publishedAt": "2026-11-01",
+      "sizeBytes": 10020355,
+      "sha256": "16693cd6e4b1fbe8efd5c00cde30017827b0e2193ff3939206758718cd27724d",
+      "access": "public"
+    }
+  ]
+}
